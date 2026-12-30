@@ -1,0 +1,6 @@
+{
+  "name": "Mannar Timbers & Furniture",
+  "description": "Seasoned hardwood timber, hand-carved main doors, CNC rotary pillars, and custom solid wood furniture in Aruppukkottai, Tamil Nadu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
